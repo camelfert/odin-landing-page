@@ -1,0 +1,98 @@
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto', arial;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.call-to-action-section {
+    display: flex;
+    border-radius: 15px;
+    margin: 50px;
+    padding: 15px 20px;
+}
+
+.action-button-section {
+    justify-content: center;
+    align-items: center;
+}
+
+.action-text {
+    color: white;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;   
+    border-radius: 8px;
+    font-size: 18px;
+    color: white;
+}
+
+button, .call-to-action-section {
+    background-color: #3882F6;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #F9FAF8;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-section {
+    display: flex;
+    padding: 50px;
+}
+
+.hero-maintext {
+    font-size: 48px;
+    color: #F9FAF8;
+}
+
+.subtext, .header-links {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: #1F2937;
+    background-color: #E5E7EB;
+}
+
+.quote-name {
+    display: flex;
+    justify-content: flex-end;
+    font-weight: bold;
+}
+
+.header-section, .footer, .hero-section {
+    background-color: #1F2937;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 50px;
+    font-size: 22px;
+    color: white;
+}
